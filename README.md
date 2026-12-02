@@ -68,7 +68,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Step 2: Read the image and convert to grayscale
-image = cv2.imread('pic.png')  # Replace with your image file path
+image = cv2.imread('img.png')  # Replace with your image file path
 gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)  # Convert to grayscale
 
 # Original Image
